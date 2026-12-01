@@ -2,4 +2,4 @@
 
 https://adventofcode.com/2025
 
-Only 12 puzzles this year. 🎄
+🎄
